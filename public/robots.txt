@@ -5,5 +5,5 @@ Disallow: /api/
 Disallow: /search?
 Disallow: /newsletter/
 
-Sitemap: https://www.nurreport.name.ng/sitemap.xml
-Sitemap: https://www.nurreport.name.ng/news-sitemap.xml
+Sitemap: https://www.nurreport.com.ng/sitemap.xml
+Sitemap: https://www.nurreport.com.ng/news-sitemap.xml

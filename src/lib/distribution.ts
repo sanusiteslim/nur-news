@@ -9,7 +9,7 @@ export type DistributionArticle = {
 
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
-  'https://www.nurreport.name.ng'
+  'https://www.nurreport.com.ng'
 
 function articleUrl(article: DistributionArticle) {
   return `${SITE_URL}/${article.category || 'news'}/${article.slug.current}`

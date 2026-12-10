@@ -9,8 +9,20 @@ import SectionOpinion from '@/components/sections/SectionOpinion'
 import MostRead from '@/components/sections/MostRead'
 import TopicsStrip from '@/components/sections/TopicsStrip'
 import NewsletterSignup from '@/components/opinion/NewsletterSignup'
+import type { Metadata } from 'next'
 
 export const revalidate = 60
+
+// The canonical lives here, not in the layout: a layout canonical is inherited
+// by every page that doesn't set its own, pointing them all at the homepage.
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/',
+    types: {
+      'application/rss+xml': [{ url: '/rss.xml', title: 'NUR Report RSS Feed' }],
+    },
+  },
+}
 
 export default async function HomePage() {
   const [rawHomepage, breaking] = await Promise.all([
